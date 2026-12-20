@@ -1,0 +1,30 @@
+{
+  "name": "agent-output-approval-receipt",
+  "version": "0.1.0",
+  "description": "Generate deterministic receipts for human-reviewed AI output.",
+  "type": "module",
+  "bin": {
+    "agent-output-approval-receipt": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "approval",
+    "ai-output",
+    "compliance",
+    "receipt"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
