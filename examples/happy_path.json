@@ -1,0 +1,25 @@
+{
+  "agent_output": {
+    "title": "Draft supplier risk summary",
+    "summary": "The agent summarized three supplier risk notes for human review and included source references.",
+    "output_ref": "local://examples/supplier-risk-summary.md",
+    "risk_level": "medium"
+  },
+  "review": {
+    "reviewer": "Jordan Avery",
+    "reviewed_at": "2026-05-24T18:30:00Z",
+    "decision": "approved",
+    "notes": "Source references and scope matched the requested internal review packet."
+  },
+  "approval_basis": {
+    "criteria_met": [
+      "Output cites the supplied source notes.",
+      "No unsupported compliance determination is made.",
+      "Sensitive identifiers are excluded from the summary."
+    ],
+    "evidence_refs": [
+      "local://examples/source-note-index.json",
+      "local://examples/reviewer-checklist.md"
+    ]
+  }
+}

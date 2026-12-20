@@ -1,0 +1,26 @@
+{
+  "agent_output": {
+    "title": "AI-generated executive briefing",
+    "summary": "The agent produced a short briefing from public program facts and marked two claims for follow-up.",
+    "output_ref": "local://examples/executive-briefing.md",
+    "risk_level": "high"
+  },
+  "review": {
+    "reviewer": "Riley Morgan",
+    "reviewed_at": "2026-05-24T20:10:00Z",
+    "decision": "approved_with_conditions",
+    "conditions": [
+      "Replace the estimated date with the confirmed publication date before sharing.",
+      "Keep the reviewer note attached to the final briefing packet."
+    ]
+  },
+  "approval_basis": {
+    "criteria_met": [
+      "The briefing stays within public-source material.",
+      "Unverified claims are clearly flagged."
+    ],
+    "evidence_refs": [
+      "local://examples/public-source-register.csv"
+    ]
+  }
+}

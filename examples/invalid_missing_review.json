@@ -1,0 +1,16 @@
+{
+  "agent_output": {
+    "title": "Draft output without review",
+    "summary": "This fixture intentionally omits the required review object.",
+    "output_ref": "local://examples/missing-review.md",
+    "risk_level": "low"
+  },
+  "approval_basis": {
+    "criteria_met": [
+      "Placeholder criterion"
+    ],
+    "evidence_refs": [
+      "local://examples/placeholder.md"
+    ]
+  }
+}
